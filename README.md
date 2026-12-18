@@ -1,4 +1,4 @@
-# 府城發展大戰（台南桌遊）
+# 府城手札 山海交會
 
 前端：`templates/index.html`（純 HTML / CSS / JS）　後端：Flask（`app.py`、`game_logic.py`、`game_data.py`）
 
